@@ -41,6 +41,7 @@ playwright-report/
 !.env.example
 
 # Docs & Office temp files
-~$*.docx
-~$*.pptx
-~$*.xlsx
+~$*
+*.docx
+*.pptx
+*.xlsx
